@@ -144,23 +144,6 @@ a:hover {
     justify-content: center;
   }
 }
-/*--- j'ai changé logo pour qu'il fait la rotation  ---*/
-@keyframes spin-x {
-  0% {
-    transform: rotateY(0deg);
-  }
-  100% {
-    transform: rotateY(360deg); /* Полный оборот */
-  }
-}
-.header-logo {
-  width: 9rem;
-  animation: spin-x 5s linear infinite;
-  perspective: 500px;
-  transform-style: preserve-3d;
-  filter: drop-shadow(4px 4px 6px rgba(0, 0, 0, 0.4));
-}
-
 .header-baseline {
   color: var(--primary-color);
 }
